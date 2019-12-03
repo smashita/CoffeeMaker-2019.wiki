@@ -1,3 +1,3 @@
-![Sequence Diagram for Use Case : Add New Recipe](![addNewRecipeCoffeeMaker](https://user-images.githubusercontent.com/45621724/70026795-8a44b080-15db-11ea-8766-062ad715d2d5.png))
+![Sequence Diagram for Add New Recipe](https://user-images.githubusercontent.com/45621724/70026795-8a44b080-15db-11ea-8766-062ad715d2d5.png)
 
 Above is the Sequence Diagram for Use Case : Add New Recipe. Only one class are involved which is Recipe class. Firstly, the customer requests to add a new recipe in the CoffeeMaker-2019 System. The system prompt the user the amount of ingredients needed for the new recipe. The customer will enter the amount of ingredients requested by the system. The system will then create a new Recipe object based on the information provided by customer. The new recipe object is then stored in the database and the customer will be notified regarding this. Finally the user will be sent back to the main menu.
