@@ -10,7 +10,7 @@ There are 6 use cases in the coffee maker system which are add recipe, delete re
 **Sequence Diagram for Add Recipe**
 ![coffeemaker_addrecipe](https://user-images.githubusercontent.com/57581819/70214171-e5120f80-1775-11ea-9eaf-46a3207f1df5.png)
 
-This is the sequence diagram for add recipe use case. This sequence diagram includes controller class :Main and other domian classes such as aCM:CoffeeMaker, aRB:RecipeBook and aR:Recipe. If the user wants to add recipe, the user needs to enter the recipe name, recipe price and amount of ingredients that he want to add in this new recipe such as amount of chocolate, coffee, milk and sugar. After the user entered the all the recipe details required, the system will print a message "The Recipe (name) is successfully added" to the user to indicate that a new recipe is added. 
+This is the sequence diagram for add recipe use case. This sequence diagram includes controller class :Main and other domian classes such as aCM:CoffeeMaker, aRB:RecipeBook and aR:Recipe. If the user wants to add recipe, the user needs to enter the recipe name, recipe price and amount of ingredients that he want to add in this new recipe such as amount of chocolate, coffee, milk and sugar. After the user entered all the recipe details required, the system will print a message "The Recipe (name) is successfully added" to the user to indicate that a new recipe is added. 
 
 
 **Sequence Diagram for Edit Recipe**
