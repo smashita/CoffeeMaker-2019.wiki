@@ -1,4 +1,4 @@
-![Make Coffee ](https://www.pastepic.xyz/images/2019/12/05/makeCoffeeFlow7e1096afb71f7b67.md.png)
+https://www.pastepic.xyz/images/2019/12/05/coffeeMakerebf66c5c0f4334f2.md.jpg
 
 Stated above is the control flow diagram for make coffee. It works as explained below
 1)  User choose to make coffee.
