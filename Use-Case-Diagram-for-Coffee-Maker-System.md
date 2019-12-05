@@ -1,1 +1,1 @@
-https://user-images.githubusercontent.com/57581819/70213153-a7ac8280-1773-11ea-8055-7e60a48e08b4.png
+![](![coffeemaker_usecase](https://user-images.githubusercontent.com/57581819/70213153-a7ac8280-1773-11ea-8055-7e60a48e08b4.png))
