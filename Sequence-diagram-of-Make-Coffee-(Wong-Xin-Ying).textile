@@ -1,3 +1,3 @@
-![Make coffee sq vsdx](https://user-images.githubusercontent.com/57699879/70331371-4ae7bf80-187a-11ea-936b-d13fdd03e360.jpg)
+!![Make coffee sq vsdx](https://user-images.githubusercontent.com/57699879/70331371-4ae7bf80-187a-11ea-936b-d13fdd03e360.jpg)!
 
 Above is sequence diagram for use case of make coffee. :Main will display recipes list that get from aR:Recipe on screen for customer to select desired recipe. User need to input selected number for recipe and amount to pay. If ingredients is enough for selected recipe, system will calculate the change of payment. If the payment is larger or equal to the amount paid, payment will be success. Otherwise, payment is failed.
