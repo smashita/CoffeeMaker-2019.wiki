@@ -1,0 +1,3 @@
+![](https://user-images.githubusercontent.com/57699879/70331938-7cad5600-187b-11ea-8fa1-d1092167247f.jpg)
+
+Above is sequence diagram for use case of make coffee. :Main will display recipes list that get from aR:Recipe on screen for customer to select desired recipe. Users need to input selected number for recipe and amount to pay. If ingredients is enough for selected recipe, system will calculate the change of payment. If the payment is larger or equal to the amount paid, payment will be success. Otherwise, payment is failed.
