@@ -1,0 +1,2 @@
+![deployment diagram 341](https://user-images.githubusercontent.com/44613097/70375395-513c7100-1938-11ea-8f12-013e83fa4b66.png)
+A deployment diagram is a structure diagram that illustrates the architecture of the system as distribution of software artifacts to deployment targets. There are 4 nodes which are consist of remote web client, remote Java client, application server and database server.
