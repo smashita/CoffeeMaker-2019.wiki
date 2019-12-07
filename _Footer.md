@@ -1,1 +1,0 @@
-Figure above show the sequence diagram for delete recipes. User can choose a list of recipes to be deleted. After user input the recipes that user want to delete, it will retrieve the recipes in aR:Recipes and delete it. A message will pop up indicate the recipe is deleted.
