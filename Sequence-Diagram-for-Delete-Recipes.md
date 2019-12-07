@@ -1,1 +1,2 @@
 ![sequence diagram](https://user-images.githubusercontent.com/57710566/70376674-46de9080-18c0-11ea-9e3c-2aab595dc758.PNG)
+Figure above show the sequence diagram for delete recipes. User can choose a list of recipes to be deleted. After user input the recipes that user want to delete, it will retrieve the recipes in aR:Recipes and delete it. A message will pop up indicate the recipe is deleted.
