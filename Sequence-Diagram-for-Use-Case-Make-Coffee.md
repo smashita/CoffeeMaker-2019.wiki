@@ -1,1 +1,0 @@
-![](https://www.pastepic.xyz/image/5ia6m)
