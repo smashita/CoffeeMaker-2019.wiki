@@ -1,0 +1,3 @@
+![Sequence diagram of use case Edit Recipe ](https://user-images.githubusercontent.com/57700759/70368350-87500580-18e4-11ea-91fb-c2185645c28b.png)
+
+This is the sequence diagram for use case edit recipe. The user can select which recipe they want to edit. The user is then required to enter the new price, amount of chocolate, coffee, milk and sugar. After all the details is entered and the name of recipe is found in the system, it will be saved in the system. A message will be sent to user to indicate the recipe is successfully edited.
