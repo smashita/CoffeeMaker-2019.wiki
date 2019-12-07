@@ -1,0 +1,3 @@
+![data flow diagram 341](https://user-images.githubusercontent.com/44613097/70375334-98763200-1937-11ea-897b-c966cdff9c52.png)
+
+This is the data flow Diagram of Order Coffee. Firstly, customer makes an order and the information is processed. After that, it is stored into database of customer and transaction. The recipe is prepared and the database of inventory is updated before a receipt is issued to the customer.
