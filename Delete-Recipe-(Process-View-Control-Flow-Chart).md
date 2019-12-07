@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/57716341/70376427-f01a9a80-1943-11ea-8a16-6d54c75d19fe.png)
+![](https://user-images.githubusercontent.com/57716341/70377069-e0528480-194a-11ea-8c99-67248dd45ae9.png)
 
 State above show the process of Delete Recipe. The process involved:
   1. User choose to delete recipe
