@@ -1,0 +1,3 @@
+![Component Diagram](https://user-images.githubusercontent.com/45045972/70367441-db55ec80-18da-11ea-833d-de24e60552f6.jpeg)
+
+This is component diagram for Development View of CoffeeMaker application.This diagram are essentially a class diagram that focus on a system's components that often used to model the static implementation view of a system. In other words, it is used to show the physical code base of the system in terms of components/ modules. There is 6 components which is Payment, User, Recipe, RecipeBook, CoffeeMaker, Inventory
