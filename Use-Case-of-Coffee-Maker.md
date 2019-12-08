@@ -1,1 +1,1 @@
-![Coffee Maker consists of 7 use cases which are add recipe, delete recipe, edit recipe, add inventory, check inventory that executed by the administrator and make coffee includes purchase coffee executed by the customer. ](https://drive.google.com/open?id=1oVol91TT4AwH0mqXG7S0kj2spGmLEd7g)
+![](https://drive.google.com/open?id=1oVol91TT4AwH0mqXG7S0kj2spGmLEd7g)
