@@ -1,0 +1,2 @@
+![](https://user-images.githubusercontent.com/57716880/70390411-b14d1900-1a05-11ea-9899-a6ec1f307193.jpg)
+The diagram above shows the Deployment Diagram of Coffee Maker. It shows the system hardware and how the system components are distributed across the processors.
