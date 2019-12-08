@@ -1,1 +1,0 @@
-https://github.com/smashita/CoffeeMaker-2019/blob/master/sequence%20diagram.png
