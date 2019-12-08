@@ -14,3 +14,8 @@ manage recipe. User can manage recipe by adding recipe, deleting recipe and also
 Design Class Diagram
 
 ![design class diagram](https://user-images.githubusercontent.com/48169885/69936344-7bde9200-1512-11ea-80d1-1e8eda337613.png)
+
+***
+Communication Diagram / Collaboration Diagram for ******Add Inventory****** Use Case
+
+![commonicationdiagram(add inventory)](https://user-images.githubusercontent.com/48169885/70386821-839dab00-19d8-11ea-948e-9afde0ac61d4.jpg)
